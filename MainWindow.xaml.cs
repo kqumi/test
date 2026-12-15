@@ -27,6 +27,11 @@ namespace prak7var1
         {
             InitializeComponent();
         }
+        private void OpenWindow_Click(object sender, RoutedEventArgs e)
+        {
+            Variant1 window = new Variant1();
+            window.Show();
+        }
 
         class Car
         {

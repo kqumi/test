@@ -36,7 +36,7 @@ namespace prak7var1
             public int God { get; set; }
             public double Probeg { get; set; }
             public string Color { get; set; }
-            public double Sost { get; set; } = 100; // Начальное состояние автомобиля
+            public double Sost { get; set; } = 100; // Начальное состояние автомобиля в процентах
 
             public string Info() // Формирование информации об автомобиле
             {

@@ -43,7 +43,7 @@ namespace prak7var1
             public string Color { get; set; }
             public double Sost { get; set; } = 100; // Начальное состояние автомобиля в процентах
 
-            public string Info()
+            public string Info() // Инфа про машинку
             {
                 return "Марка: " + Marka +
                        "\nМодель: " + Model +

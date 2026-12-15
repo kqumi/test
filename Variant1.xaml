@@ -1,0 +1,20 @@
+﻿<Window x:Class="prak7var1.Variant1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Проверка числа"
+        Height="400" Width="650" WindowStartupLocation="CenterScreen" Background="#FFF0E6">
+
+    <Grid Margin="25">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="55"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="55"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Label Grid.Row="0" Content="Проверка двузначного числа" FontSize="23" FontWeight="Bold" Foreground="#C25E3A" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+        <Label Grid.Row="1" Content="Введите двузначное число:" FontSize="17" Foreground="#7B3F2D" VerticalContentAlignment="Center"/>
+        <TextBox Grid.Row="2" x:Name="chislo" FontSize="18" Height="35" VerticalContentAlignment="Center" Background="#FFF8F4"/>
+        <Button Grid.Row="3" Content="Проверить" FontSize="17" FontWeight="SemiBold" Background="#FFAD8A" Foreground="White" Height="38" Width="180" HorizontalAlignment="Center" Click="Button_Click"/>
+        <TextBlock Grid.Row="4" x:Name="result" FontSize="17" FontWeight="SemiBold" Foreground="#C25E3A" TextWrapping="Wrap" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Grid>
+</Window>
